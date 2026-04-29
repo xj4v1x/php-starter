@@ -1,4 +1,4 @@
-# PHP Starter Kit
+# PHP Starter Kit v1.0
 
 Starter kit PHP minimalista sin frameworks. Listo para desplegar en hosting compartido (cPanel / Apache).
 
