@@ -136,3 +136,22 @@ User::delete($id);
 3. Apunta el document root a la carpeta `/public`
 4. Si el app vive en un subdirectorio, configura `APP_BASE_PATH` con ese prefijo
 5. Verifica que `mod_rewrite` esté activo en Apache
+
+
+---
+---
+
+# 🚀 Evolución del proyecto
+
+Este proyecto corresponde a **v1 (starter kit base)**.
+
+👉 La evolución del proyecto continúa en:
+
+## 🟡 PHP Starter Kit v2
+https://github.com/tuusuario/php-starter-kit-v2
+
+### Cambios en v2:
+- incluye módulo demo (Users CRUD)
+- control de entorno mejorado (APP_ENV)
+- estructura preparada para aplicaciones reales
+- scaffolding de services y logs
