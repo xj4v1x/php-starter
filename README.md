@@ -148,7 +148,7 @@ Este proyecto corresponde a **v1 (starter kit base)**.
 👉 La evolución del proyecto continúa en:
 
 ## 🟡 PHP Starter Kit v2
-https://github.com/tuusuario/php-starter-kit-v2
+[https://github.com/xj4v1x/php-starter-v2](https://github.com/xj4v1x/php-starter-v2)
 
 ### Cambios en v2:
 - incluye módulo demo (Users CRUD)
